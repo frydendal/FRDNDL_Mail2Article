@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+  <update>
+    <name>FRDNDL Mail2Article</name>
+    <description>FRDNDL Mail2Article 0.4.8 for Joomla 6. Package includes administrator component and Scheduler task plugin.</description>
+    <element>pkg_mail2article</element>
+    <type>package</type>
+    <version>0.4.8</version>
+    <infourl title="FRDNDL Mail2Article 0.4.8">https://github.com/frydendal/FRDNDL_Mail2Article/releases/tag/v0.4.8</infour>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/frydendal/FRDNDL_Mail2Article/releases/download/v0.4.8/FRDNDL_Mail2Article_0.4.8.zip</downloadurl>
+    </downloads>
+    <targetplatform name="joomla" version="6.*" />
+  </update>
+</updates>
